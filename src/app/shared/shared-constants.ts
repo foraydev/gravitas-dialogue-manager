@@ -18,7 +18,7 @@ export const NEW_BRANCH: DialogueBranchParseable = {
     }
 };
 export const NEW_LINE: DialogueLineParseable = {
-    speakerPicture: '{DEFAULT}-normal',
+    speakerPicture: '{DEFAULT}',
     speakerEmotion: 'normal',
     voiceline: '',
     effect: '',
